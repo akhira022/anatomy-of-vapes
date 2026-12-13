@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Hero } from "@/components/Hero";
+import { LandingFilm } from "@/components/LandingFilm";
 import { PartnerLogos } from "@/components/layout/PartnerLogos";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { ThemeToggle } from "@/components/theme/ThemeToggle";
@@ -132,6 +133,8 @@ export default function Home() {
 
       <main id="main-content" className="flex-1">
         <Hero />
+
+        <LandingFilm />
 
         <ImpactLandingPreview />
 
